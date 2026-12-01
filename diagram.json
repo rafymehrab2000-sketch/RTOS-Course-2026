@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Md Mehrab Hasan Rafy",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": -220, "left": 140, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-led", "id": "ledR", "top": -60, "left": 380, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "ledG", "top": -60, "left": 440, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "ledB", "top": -60, "left": 500, "attrs": { "color": "blue" } },
+    { "type": "wokwi-led", "id": "ledY", "top": -60, "left": 560, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-pushbutton", "id": "btnR", "top": 60, "left": 370, "attrs": { "color": "red", "label": "RED" } },
+    { "type": "wokwi-pushbutton", "id": "btnG", "top": 130, "left": 370, "attrs": { "color": "green", "label": "GREEN" } },
+    { "type": "wokwi-pushbutton", "id": "btnB", "top": 200, "left": 370, "attrs": { "color": "blue", "label": "BLUE" } },
+    { "type": "wokwi-pushbutton", "id": "btnY", "top": 270, "left": 370, "attrs": { "color": "yellow", "label": "YELLOW" } },
+    { "type": "wokwi-pushbutton", "id": "btnS", "top": 350, "left": 370, "attrs": { "color": "black", "label": "START/RESET" } },
+    { "type": "wokwi-buzzer", "id": "bz", "top": 330, "left": 560, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "lcd:GND", "esp:GND.1", "black", [] ],
+    [ "lcd:VCC", "esp:5V", "red", [] ],
+    [ "lcd:SDA", "esp:8", "green", [] ],
+    [ "lcd:SCL", "esp:9", "orange", [] ],
+
+    [ "ledR:A", "esp:15", "red", [] ],
+    [ "ledG:A", "esp:16", "green", [] ],
+    [ "ledB:A", "esp:17", "blue", [] ],
+    [ "ledY:A", "esp:18", "gold", [] ],
+    [ "ledR:C", "esp:GND.2", "black", [] ],
+    [ "ledG:C", "esp:GND.2", "black", [] ],
+    [ "ledB:C", "esp:GND.2", "black", [] ],
+    [ "ledY:C", "esp:GND.2", "black", [] ],
+
+    [ "btnR:1.l", "esp:4", "red", [] ],
+    [ "btnG:1.l", "esp:5", "green", [] ],
+    [ "btnB:1.l", "esp:6", "blue", [] ],
+    [ "btnY:1.l", "esp:7", "gold", [] ],
+    [ "btnS:1.l", "esp:12", "gray", [] ],
+    [ "btnR:2.l", "esp:GND.1", "black", [] ],
+    [ "btnG:2.l", "esp:GND.1", "black", [] ],
+    [ "btnB:2.l", "esp:GND.1", "black", [] ],
+    [ "btnY:2.l", "esp:GND.1", "black", [] ],
+    [ "btnS:2.l", "esp:GND.1", "black", [] ],
+
+    [ "bz:1", "esp:GND.2", "black", [] ],
+    [ "bz:2", "esp:21", "purple", [] ]
+  ],
+  "dependencies": {}
+}
