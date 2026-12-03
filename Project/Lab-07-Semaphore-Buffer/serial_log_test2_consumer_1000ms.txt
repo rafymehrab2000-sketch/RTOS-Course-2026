@@ -1,0 +1,31 @@
+Semaphore buffer challenge
+Consumer 0 read 0 (total=1)
+Consumer 1 read 1 (total=2)
+Producer 2 waiting: buffer full
+Producer 4 waiting: buffer full
+Producer 3 waiting: buffer full
+Producer 0 waiting: buffer full
+Producer 1 waiting: buffer full
+Consumer 0 read 2 (total=3)
+Consumer 1 read 4 (total=4)
+Producer 4 waiting: buffer full
+Producer 2 waiting: buffer full
+Consumer 0 read 3 (total=5)
+Consumer 1 read 0 (total=6)
+Producer 3 waiting: buffer full
+Consumer 0 read 1 (total=7)
+Consumer 1 read 4 (total=8)
+Consumer 0 read 2 (total=9)
+Consumer 1 read 3 (total=10)
+Consumer 0 read 0 (total=11)
+Consumer 1 read 1 (total=12)
+Consumer 0 read 4 (total=13)
+Consumer 1 read 2 (total=14)
+Consumer 0 read 3 (total=15)
+TOTAL=15 expected=15 invalid=0
+Value 0: count=3 expected=3
+Value 1: count=3 expected=3
+Value 2: count=3 expected=3
+Value 3: count=3 expected=3
+Value 4: count=3 expected=3
+PASS: total and all frequencies correct

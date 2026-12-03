@@ -1,0 +1,27 @@
+Timed Study Session - send s to start
+Ready: timers created (dormant), LED off
+[19427 ms] Session started, LED on, Remaining: 10 s
+[20427 ms] Remaining: 9 s
+[20867 ms] 's' ignored: session already running (Remaining: 9 s)
+[21427 ms] Remaining: 8 s
+[21867 ms] 's' ignored: session already running (Remaining: 8 s)
+[22427 ms] Remaining: 7 s
+[23427 ms] Remaining: 6 s
+[24107 ms] 's' ignored: session already running (Remaining: 6 s)
+[24427 ms] Remaining: 5 s
+[25427 ms] Remaining: 4 s
+[26427 ms] Remaining: 3 s
+[27427 ms] Remaining: 2 s
+[28427 ms] Remaining: 1 s
+[29427 ms] Session complete after 10036 ms, LED off
+[43643 ms] Session started, LED on, Remaining: 10 s
+[44643 ms] Remaining: 9 s
+[45643 ms] Remaining: 8 s
+[46643 ms] Remaining: 7 s
+[47643 ms] Remaining: 6 s
+[48643 ms] Remaining: 5 s
+[49643 ms] Remaining: 4 s
+[50643 ms] Remaining: 3 s
+[51643 ms] Remaining: 2 s
+[52643 ms] Remaining: 1 s
+[53643 ms] Session complete after 10036 ms, LED off

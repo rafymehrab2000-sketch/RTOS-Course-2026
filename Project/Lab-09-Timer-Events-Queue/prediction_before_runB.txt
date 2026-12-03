@@ -1,0 +1,12 @@
+Prediction written before Run B was started (task delay 500 ms):
+
+Yes, the queue will fill. The timer ISR produces 10 numbers per second (every 100 ms),
+but the task can take only about 2 numbers per second (one per 500 ms). The queue has
+only 4 slots.
+
+Expected output: 1 is received at once. While the task waits 500 ms, interrupts 2, 3, 4
+and 5 fill the four slots, and the next ones are dropped because the queue is full. So the
+first numbers should be 1, 2, 3, 4, 5 without a gap (the old numbers already waiting in
+the queue), and then the first gap. After that, each receive frees one slot, the next
+interrupt fills it, and the printed numbers should jump by about 5 each time
+(roughly every fifth number is printed).
